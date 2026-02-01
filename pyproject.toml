@@ -1,0 +1,22 @@
+[tool.poetry]
+name = "geometry-api"
+version = "0.1.0"
+description = "API pour calculer le périmètre et la surface d'un rectangle"
+authors = ["Your Name <you@example.com>"]
+readme = "README.md"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fastapi = "^0.104.0"
+uvicorn = {extras = ["standard"], version = "^0.24.0"}
+pydantic = "^2.0"
+geometry = {git = "https://github.com/de87684333/geometry.git@v0.1.0"}
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.4.0"
+httpx = "^0.25.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.msvc.build"
